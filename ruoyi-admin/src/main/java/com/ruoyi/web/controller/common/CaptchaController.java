@@ -39,6 +39,7 @@ public class CaptchaController
     
     @Autowired
     private ISysConfigService configService;
+
     /**
      * 生成验证码
      */
